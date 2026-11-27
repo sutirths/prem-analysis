@@ -1,0 +1,14 @@
+{
+  "name": "prem-analysis",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node live/server.mjs",
+    "forecast": "node live/cli.mjs",
+    "test": "node --test tests/live.test.mjs",
+    "backtest": "node scripts/backtest.mjs"
+  }
+}

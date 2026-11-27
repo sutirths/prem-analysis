@@ -13,3 +13,6 @@ secrets_config.py
 # Generated project output
 correlation_plot.png
 data/raw/
+node_modules/
+.vercel/
+forecast.json

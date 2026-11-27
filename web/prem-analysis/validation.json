@@ -1,0 +1,34 @@
+{
+  "season": "2025/26",
+  "priorSeason": "2024/25",
+  "generatedAt": "2026-11-27T05:21:59.772Z",
+  "model": "poisson-shrinkage-v1",
+  "runs": 4000,
+  "metrics": [
+    {
+      "completedMatches": 50,
+      "modelMAE": 4.2,
+      "currentTableMAE": 4.6
+    },
+    {
+      "completedMatches": 110,
+      "modelMAE": 3.1,
+      "currentTableMAE": 2.9
+    },
+    {
+      "completedMatches": 190,
+      "modelMAE": 2.4,
+      "currentTableMAE": 2.2
+    },
+    {
+      "completedMatches": 280,
+      "modelMAE": 1.6,
+      "currentTableMAE": 1.5
+    }
+  ],
+  "sources": [
+    "https://www.football-data.co.uk/mmz4281/2425/E0.csv",
+    "https://www.football-data.co.uk/mmz4281/2526/E0.csv"
+  ],
+  "limitations": "One held-out season; not probability calibration. Results-derived final rankings omit administrative deductions. Every checkpoint uses only earlier-season priors and matches completed by the cutoff. Remaining fixture results are hidden."
+}

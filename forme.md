@@ -1,3 +1,5 @@
+> This document describes the original Gameweek 5 research experiment. The project now also includes a live dashboard and statistical season simulator; see README.md for the current implementation and validation.
+
 # Premier League Rank Analysis: Interview Guide
 
 ## Project summary

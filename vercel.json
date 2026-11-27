@@ -1,0 +1,22 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "",
+  "installCommand": "",
+  "outputDirectory": "web",
+  "functions": {
+    "api/prem.mjs": {
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/prem-analysis",
+      "destination": "/prem-analysis/index.html"
+    },
+    {
+      "source": "/prem-analysis/",
+      "destination": "/prem-analysis/index.html"
+    }
+  ]
+}
